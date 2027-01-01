@@ -6,7 +6,7 @@ builds:
       env:
         - CGO_ENABLED=0
       ldflags:
-        - -w -s -X "github.com/soulteary/hosts-blackhole/internal/version/version.Version={{ .Tag }}"
+        - -w -s -X "github.com/soulteary/hosts-blackhole/internal/version.VERSION={{ .Tag }}"
     id: macos
     goos: [ darwin ]
     goarch: [ amd64, arm64 ]
